@@ -1,11 +1,11 @@
 {
   "schemaVersion": "2026-07-28",
-  "generatedAt": "2026-11-25T12:19:20.028Z",
+  "generatedAt": "2026-12-01T19:29:49.721Z",
   "project": "Edinici.ru public calculation golden cases",
   "source": {
     "site": "https://edinici.ru",
     "methodology": "https://edinici.ru/methodology#avtotesty",
-    "commitSha": "f11be122c5b8970befd8c3e96c859aeb7c279dfc",
+    "commitSha": "f2511aa940daca7eb72c7e70b83bd6f3aa105746",
     "workingTree": "clean"
   },
   "cases": [

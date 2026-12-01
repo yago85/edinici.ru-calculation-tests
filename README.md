@@ -13,8 +13,8 @@ Each case has an `oracle` object. The current production-engine outputs are mark
 Current public export:
 
 - Golden cases: 89
-- Source commit: f11be122c5b8970befd8c3e96c859aeb7c279dfc (clean working tree at export)
-- Source release verification: passed at 2026-11-25T12:16:52.132Z
+- Source commit: f2511aa940daca7eb72c7e70b83bd6f3aa105746 (clean working tree at export)
+- Source release verification: passed at 2026-12-01T19:26:31.587Z
 - Methodology page: https://edinici.ru/methodology#avtotesty
 
 ### Accuracy model
@@ -44,8 +44,8 @@ Current public export:
 Текущий публичный экспорт:
 
 - Golden cases: 89
-- Commit исходного проекта: f11be122c5b8970befd8c3e96c859aeb7c279dfc (рабочее дерево при экспорте: clean)
-- Проверка исходной версии перед экспортом: пройдена, 2026-11-25T12:16:52.132Z
+- Commit исходного проекта: f2511aa940daca7eb72c7e70b83bd6f3aa105746 (рабочее дерево при экспорте: clean)
+- Проверка исходной версии перед экспортом: пройдена, 2026-12-01T19:26:31.587Z
 - Страница методологии: https://edinici.ru/methodology#avtotesty
 
 ### Архитектура точности
