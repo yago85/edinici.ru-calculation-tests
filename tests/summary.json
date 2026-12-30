@@ -1,11 +1,11 @@
 {
   "schemaVersion": "2026-07-28",
-  "generatedAt": "2026-12-29T14:20:20.567Z",
+  "generatedAt": "2026-12-30T19:30:15.538Z",
   "repository": "https://github.com/yago85/edinici.ru-calculation-tests",
   "site": "https://edinici.ru",
   "methodology": "https://edinici.ru/methodology#avtotesty",
   "sourceRevision": {
-    "commitSha": "cce157aa1b27149b4b3ec2fee4d08d5d3d28fd43",
+    "commitSha": "7e55e544b8a894192c8c031575fd4afd3e0c7585",
     "workingTree": "clean"
   },
   "publicGoldenCases": 89,
@@ -17,9 +17,9 @@
   },
   "releaseEvidence": {
     "status": "passed",
-    "verifiedAt": "2026-12-29T14:16:20.763Z",
-    "sourceSha": "cce157aa1b27149b4b3ec2fee4d08d5d3d28fd43",
-    "release": "v0.4.143",
-    "qaReportSha256": "6e8a93ace2dcb7dfcd2c53c4c6932dc2eab51bc2f15d04d591599b395d394789"
+    "verifiedAt": "2026-12-30T19:20:09.773Z",
+    "sourceSha": "7e55e544b8a894192c8c031575fd4afd3e0c7585",
+    "release": "v0.4.145",
+    "qaReportSha256": "2590346cc7a37ff72f2d599cb770fc018b70c9f58f4de32636f29fd4b6f8ee20"
   }
 }
